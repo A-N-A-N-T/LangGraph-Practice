@@ -3,6 +3,7 @@ langgraph
 langchain-core
 langchain-community
 langchain-mistralai
+langchain-huggingface
 
 python-dotenv
 
@@ -18,3 +19,7 @@ streamlit
 faiss-cpu
 
 langsmith
+
+pypdf
+
+sentence-transformers
